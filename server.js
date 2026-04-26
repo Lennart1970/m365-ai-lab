@@ -1,4 +1,4 @@
-import { createReadStream, existsSync } from "node:fs";
+import { createReadStream, existsSync, statSync } from "node:fs";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 import http from "node:http";
@@ -24,7 +24,12 @@ function resolvePath(url) {
 
 const server = http.createServer((request, response) => {
   const filePath = resolvePath(request.url || "/");
-  const pathToServe = existsSync(filePath) ? filePath : join(publicDir, "index.html");
+  const pathToServe =
+    existsSync(filePath) && statSync(filePath).isDirectory()
+      ? join(filePath, "index.html")
+      : existsSync(filePath)
+        ? filePath
+        : join(publicDir, "index.html");
   const contentType = contentTypes[extname(pathToServe)] || "application/octet-stream";
 
   response.writeHead(200, {

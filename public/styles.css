@@ -77,6 +77,13 @@ a {
   font-weight: 650;
 }
 
+.lang-switch {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  padding: 7px 12px;
+}
+
 .hero,
 .section,
 .footer {
