@@ -286,6 +286,22 @@ h3 {
   margin-bottom: 0;
 }
 
+.prompt-card {
+  background: #111827;
+  border-radius: 18px;
+  color: #eef2ff;
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 18px 0 0;
+  overflow-x: auto;
+  padding: 18px;
+  white-space: pre-wrap;
+}
+
+.prompt-card code {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
 .section-heading {
   max-width: 760px;
 }

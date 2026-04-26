@@ -44,7 +44,7 @@
           <p class="card-label">First route</p>
           <ol>
             <li><a href="https://www.cursor.com/downloads">Download Cursor</a></li>
-            <li>Open the starter repo</li>
+            <li>Paste the GitHub CLI setup prompt</li>
             <li>Sign in to Microsoft 365</li>
             <li>Let the agent guide setup</li>
             <li>Publish your first AI app</li>
@@ -65,13 +65,19 @@
           </article>
           <article>
             <span>02</span>
-            <h3>Pick a template</h3>
-            <p>Start with a concrete use case like lead intake, mailbox triage or market intelligence.</p>
+            <h3>Paste the first setup prompt</h3>
+            <p>Let Cursor check whether GitHub CLI is installed, install it where needed and complete `gh auth login`.</p>
+            <pre class="prompt-card"><code>I want to use this M365 AI Lab template.
+
+Check whether GitHub CLI (`gh`) is installed on my computer.
+If `gh` is missing, give me the right installation steps for my operating system.
+Then verify with `gh --version` and guide me through `gh auth login`.
+Stop when GitHub CLI works and I am signed in.</code></pre>
           </article>
           <article>
             <span>03</span>
-            <h3>Follow the playbook</h3>
-            <p>The prompt set guides you through GitHub, Azure CLI, Power Platform CLI and Dataverse.</p>
+            <h3>Pick your first template</h3>
+            <p>Then start with a concrete use case like lead intake, mailbox triage or market intelligence.</p>
           </article>
         </div>
       </section>
